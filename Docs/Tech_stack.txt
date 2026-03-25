@@ -1,0 +1,23 @@
+Backend
+Python 3.10+
+
+Retrieval
+arXiv API
+Wikipedia API
+DuckDuckGo (ddgs)
+
+Embeddings
+sentence-transformers (all-MiniLM-L6-v2)
+
+Vector DB
+FAISS (local, cosine similarity via IndexFlatIP)
+
+NLP
+spaCy (en_core_web_sm) — entity extraction, claim structuring
+
+Graph
+NetworkX (directed knowledge graph)
+
+Summarisation (optional)
+Ollama (local LLM — mistral / llama3 / phi3)
+Falls back to template summary if not installed

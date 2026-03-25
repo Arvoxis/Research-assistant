@@ -1,0 +1,37 @@
+User Query
+    ↓
+[1] Query Decomposition (spaCy NER + domain hints)
+    → Sub-queries for broader retrieval
+    ↓
+[2] Multi-Source Ingestion3
+    ├── ArXiv (academic papers, abstracts)
+    ├── Wikipedia (topic summaries)
+    └── Web Search (DuckDuckGo → article scrape)
+    ↓
+[3] Dedup + Clean (noise removal, artifact stripping, year recovery)
+    ↓
+[4] Embed documents → FAISS (all-MiniLM-L6-v2)
+    ↓
+[5] Semantic Search + Source Balancing
+    → Top K docs with enforced source diversity
+    ↓
+[6] Claim Extraction (sentence-level)
+    → Embed sentences, filter by query relevance
+    → spaCy dependency parse on relevant sentences only
+    → Structured (subject, relation, object) triples
+    ↓
+[7] Knowledge Graph (NetworkX)
+    → Lemma normalisation, edge merging, contradiction detection
+    ↓
+Report Generation
+    ├── Research Summary (Ollama LLM / template fallback)
+    ├── Sources Retrieved (with credibility ratings)
+    ├── Knowledge Graph statistics
+    ├── Strongest Claims (evidence-scored)
+    ├── Key Concepts (degree centrality)
+    ├── Topic Clusters (greedy k-centre)
+    ├── Contradictions
+    ├── ★ Research Timeline (year-annotated claims)
+    ├── ★ Coverage Heatmap (8 universal research zones)
+    ├── ★ Knowledge Gap Analysis (unanswered sub-questions)
+    └── Output Quality Evaluation (RAGAS-inspired metrics)

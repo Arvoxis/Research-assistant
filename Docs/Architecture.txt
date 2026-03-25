@@ -1,0 +1,33 @@
+/app
+    main.py
+
+/modules
+    __init__.py
+    config.py
+    shared_model.py
+    shared_nlp.py
+    query_decomposer.py
+    retrieval.py
+    text_cleaner.py
+    embedding_store.py
+    source_balancer.py
+    claim_extraction.py
+    graph_builder.py
+    evidence_scorer.py
+    report_generator.py
+    summarizer.py
+    evaluator.py
+    topic_clusterer.py
+    timeline.py
+    heatmap.py
+    knowledge_gap_detector.py
+
+/Docs
+    Architecture.txt
+    Pipeline.txt
+    Tech_stack.txt
+
+/tests
+    test_text_cleaner.py
+    test_evidence_scorer.py
+    test_query_decomposer.py

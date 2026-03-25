@@ -1,0 +1,28 @@
+# Core
+arxiv
+requests
+wikipedia
+beautifulsoup4
+networkx
+numpy
+spacy
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# Web search (pick one — ddgs is the new name)
+ddgs
+# duckduckgo-search  # old name, fallback
+
+# Optional: for LLM-powered summaries
+# Install Ollama from https://ollama.com  (free, local)
+# Then run: ollama pull mistral
+# No pip install needed for Ollama itself
+
+# Web server
+fastapi
+uvicorn[standard]
+
+# After pip install, also run:
+# python -m spacy download en_core_web_sm
