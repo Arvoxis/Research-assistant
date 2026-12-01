@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
@@ -46,8 +46,7 @@ Give it a research query. It fans out across arXiv, Wikipedia, and the web simul
 ## Getting Started
 
 ### Prerequisites
-- Python 3.8+
-- A webcam is **not** required — this is a text research tool
+- Python 3.10+ (current spaCy and sentence-transformers need it)
 
 ### Installation
 
